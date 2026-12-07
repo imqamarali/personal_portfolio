@@ -44,6 +44,7 @@ export default function App() {
   useFollowingSidebar(asideRef, layoutRef)
 
   return (
+    <>
     <div className="page">
       <Hero />
       <QuickNav />
@@ -63,5 +64,7 @@ export default function App() {
       </div>
       <footer>© {new Date().getFullYear()} Qamar Ali · Software Engineer · Islamabad, Pakistan</footer>
     </div>
+    <div className="shield-msg" aria-hidden="true">Content is protected. Return to the page to continue viewing.</div>
+    </>
   )
 }

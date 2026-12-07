@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /screens/
+Disallow: /logos/
+
+User-agent: Googlebot-Image
+Disallow: /

@@ -1,3 +1,4 @@
+import { SecureImg } from './SecureImg.jsx'
 import { useState } from 'react'
 import { profile, about, industries, achievements, jobs, clients, erp, finance, projectFilters, projects, practices } from '../data.jsx'
 import { Chips } from './Sidebar.jsx'
@@ -44,7 +45,7 @@ export function Experience() {
 function ClientCard({ c }) {
   const body = (
     <>
-      <img className="logo img" src={`/logos/${c.logo}.webp`} alt={`${c.name} logo`} loading="lazy" width="48" height="48" />
+      <SecureImg lazy className="logo img" src={`/logos/${c.logo}.webp`} alt={`${c.name} logo`} />
       <span><b>{c.name}</b><span className="s">{c.sub}</span></span>
       <span className={`tags${c.tone === 'g' ? ' g' : ''}`}>{c.tags.map((t) => <i key={t}>{t}</i>)}</span>
     </>

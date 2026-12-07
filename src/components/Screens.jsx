@@ -1,3 +1,4 @@
+import { SecureImg } from './SecureImg.jsx'
 import { useCallback, useEffect, useState } from 'react'
 import { screens } from '../data.jsx'
 
@@ -27,7 +28,7 @@ export function Screens() {
       <div className="gallery">
         {screens.map(([file, title, desc, wide], i) => (
           <button className={`shot${wide ? ' wide' : ''}`} key={file} onClick={() => setCur(i)}>
-            <img src={`/screens/${file}-thumb.webp`} alt={title} loading="lazy" decoding="async" />
+            <SecureImg lazy src={`/screens/${file}-thumb.webp`} alt={title} />
             <div><b>{title}</b><span>{desc}</span></div>
           </button>
         ))}
@@ -37,7 +38,7 @@ export function Screens() {
       <div className={`lb${open ? ' on' : ''}`} role="dialog" aria-modal="true" onClick={(e) => e.target === e.currentTarget && close()}>
         <button className="x" aria-label="Close" onClick={close}>×</button>
         <button className="pv" aria-label="Previous" onClick={() => go(-1)}>‹</button>
-        {s && <img src={`/screens/${s[0]}.webp`} alt={s[1]} />}
+        {s && <SecureImg key={s[0]} src={`/screens/${s[0]}.webp`} alt={s[1]} />}
         {s && <p><b>{s[1]}</b> — {s[2]}</p>}
         <button className="nx" aria-label="Next" onClick={() => go(1)}>›</button>
       </div>

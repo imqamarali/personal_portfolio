@@ -241,3 +241,14 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:8px 0 2px}
   .qnav,.filters,.cta .btns,.lb{display:none!important}
   .card,.proj,.job,.mod,.fmod,.shot{box-shadow:none;break-inside:avoid}
 }
+
+/* ---------- content protection ---------- */
+img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+img.secure{opacity:0;transition:opacity .25s}
+img.secure.ready{opacity:1}
+.shot img.secure,.logo.img.secure{background:#f3efe8}
+.shot img,.cl img,.avatar{pointer-events:none}
+.shield-msg{display:none}
+html.shield .page,html.shield .lb{filter:blur(22px) saturate(.6);transition:filter .08s}
+html.shield .shield-msg{display:grid;position:fixed;inset:0;z-index:200;place-items:center;background:rgba(243,240,234,.55);font:600 15px var(--sans);color:var(--ink2);text-align:center;padding:20px}
+@media print{html body *{visibility:hidden!important}html body:after{content:"Printing is disabled for this portfolio.";visibility:visible;display:block;padding:40px;font:16px sans-serif}}

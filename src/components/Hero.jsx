@@ -1,9 +1,10 @@
+import { SecureImg } from './SecureImg.jsx'
 import { profile, pills, stats, nav } from '../data.jsx'
 
 export function Hero() {
   return (
     <header className="hero" id="top">
-      <img className="avatar" src={profile.photo} alt={profile.name} width="100" height="100" fetchPriority="high" />
+      <SecureImg className="avatar" src={profile.photo} alt={profile.name} />
       <div>
         <div className="eyebrow">{profile.eyebrow}</div>
         <h1>{profile.name}</h1>
