@@ -82,9 +82,20 @@ export const achievements = [
   <>Built in-house <b>security and load-testing tooling</b> and an <b>offline OCR "digital employee"</b>.</>,
 ]
 
+export const currentJob = {
+  title: 'Full Stack Developer', when: 'Dec 2026 – Present', company: 'HBCS · Business Setup & Accounting Services, UAE',
+  url: 'https://hbcsuae.com', logo: 'hbcs', tagline: 'The GPS for your business journey.',
+  points: [
+    'Build and maintain the web platforms and internal systems behind HBCS business setup, accounting and outsourcing services in the UAE.',
+    'Develop client, consultation and service-request workflows that connect the website, WhatsApp and the operations team.',
+    'Bring my ERP and double-entry accounting experience to bookkeeping, VAT and financial reporting tools for HBCS clients.',
+    'Own features end to end, from database design and APIs to responsive English/Arabic interfaces, deployment and security.',
+  ],
+}
+
 export const jobs = [
   {
-    title: 'Senior Software Developer', when: 'Apr 2024 – Present', company: 'Creative Garage Pvt Ltd · Islamabad',
+    title: 'Senior Software Developer', when: 'Apr 2024 – Dec 2026', company: 'Creative Garage Pvt Ltd · Islamabad',
     points: [
       "Architect and maintain the company's real-estate ERP and CRM covering property, sales, finance, HR, payroll, attendance and reporting.",
       'Built the finance and accounting module: chart of accounts, double-entry vouchers, ledgers, financial statements and bank reconciliation.',

@@ -1,6 +1,6 @@
 import { SecureImg } from './SecureImg.jsx'
 import { useState } from 'react'
-import { profile, about, industries, achievements, jobs, clients, erp, finance, projectFilters, projects, practices } from '../data.jsx'
+import { profile, about, industries, achievements, currentJob, jobs, clients, erp, finance, projectFilters, projects, practices } from '../data.jsx'
 import { Chips } from './Sidebar.jsx'
 
 const Head = ({ icon, title, children }) => (
@@ -29,6 +29,19 @@ export function Experience() {
   return (
     <section className="card" id="experience">
       <Head icon="⌂" title="Work experience"><small>April 2023 – Present</small></Head>
+      <div className="job now">
+        <a className="job-logo" href={currentJob.url} target="_blank" rel="noopener" aria-label="HBCS website">
+          <SecureImg src={`/logos/${currentJob.logo}.webp`} alt="HBCS logo" />
+        </a>
+        <div className="job-body">
+          <div className="top">
+            <h3>{currentJob.title} <span className="badge">● Current</span></h3>
+            <span className="when">{currentJob.when}</span>
+          </div>
+          <div className="co"><a href={currentJob.url} target="_blank" rel="noopener">{currentJob.company}</a></div>
+          <ul>{currentJob.points.map((p) => <li key={p}>{p}</li>)}</ul>
+        </div>
+      </div>
       <div className="xp">
         {jobs.map((j) => (
           <div className="job" key={j.title}>
