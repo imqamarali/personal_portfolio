@@ -1,6 +1,6 @@
 import { SecureImg } from './SecureImg.jsx'
 import { useCallback, useEffect, useState } from 'react'
-import { screens } from '../data.jsx'
+import { screens, biometric } from '../data.jsx'
 
 export function Screens() {
   const [cur, setCur] = useState(-1) // -1 = lightbox closed
@@ -33,7 +33,14 @@ export function Screens() {
           </button>
         ))}
       </div>
-      <p className="note">Screens are from the live Etihad Town deployment of Super System, with personal data (names, CNICs, project names, bank accounts) blurred.</p>
+      <div className="bio">
+        <div className="bio-head"><span className="bio-ic">◉</span><div><b>{biometric.title}</b><p>{biometric.intro}</p></div></div>
+        <ol className="bio-steps">
+          {biometric.steps.map(([t, d], i) => <li key={t}><em>{i + 1}</em><div><strong>{t}</strong><span>{d}</span></div></li>)}
+        </ol>
+        <ul className="bio-points">{biometric.points.map((p) => <li key={p}>{p}</li>)}</ul>
+      </div>
+      <p className="note">Screens are from live client deployments of Super System and CG Biometric, with personal data (names, CNICs, contact details, bank accounts and fingerprints) blurred.</p>
 
       <div className={`lb${open ? ' on' : ''}`} role="dialog" aria-modal="true" onClick={(e) => e.target === e.currentTarget && close()}>
         <button className="x" aria-label="Close" onClick={close}>×</button>

@@ -252,3 +252,17 @@ img.secure.ready{opacity:1}
 html.shield .page,html.shield .lb{filter:blur(22px) saturate(.6);transition:filter .08s}
 html.shield .shield-msg{display:grid;position:fixed;inset:0;z-index:200;place-items:center;background:rgba(243,240,234,.55);font:600 15px var(--sans);color:var(--ink2);text-align:center;padding:20px}
 @media print{html body *{visibility:hidden!important}html body:after{content:"Printing is disabled for this portfolio.";visibility:visible;display:block;padding:40px;font:16px sans-serif}}
+
+/* biometric explainer under the screens gallery */
+.bio{margin-top:10px;border:1px solid var(--line);border-left:4px solid #3a9a6f;border-radius:10px;background:var(--soft);padding:11px 14px}
+.bio-head{display:flex;gap:11px;align-items:flex-start}
+.bio-ic{flex:none;width:30px;height:30px;border-radius:8px;background:#e9f5ef;color:#1f6b4c;display:grid;place-items:center;font-size:16px}
+.bio-head b{display:block;font-size:14px;color:#1f4f3a}
+.bio-head p{font-size:13px;color:var(--ink2);margin-top:2px}
+.bio-steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:10px 0 8px}
+.bio-steps li{display:flex;gap:8px;background:#fff;border:1px solid var(--line);border-radius:9px;padding:7px 10px}
+.bio-steps em{flex:none;font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--navy2);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
+.bio-steps strong{display:block;font-size:12.8px;color:var(--navy)}
+.bio-steps span{display:block;font-size:12px;color:var(--ink2);line-height:1.45}
+.bio-points{list-style:disc;padding-left:18px;display:grid;grid-template-columns:1fr 1fr;gap:2px 20px;font-size:12.5px;color:var(--ink2)}
+@media(max-width:920px){.bio-steps,.bio-points{grid-template-columns:1fr}}

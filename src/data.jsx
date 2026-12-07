@@ -156,7 +156,25 @@ export const screens = [
   ['vendor-purchase', 'Vendor & purchase', 'Demand → quotation → PR → PO → invoice pipeline with aging charts'],
   ['finance-reports', 'Finance reports centre', '37 reports: statements, ledgers, journals, trial balance, receiving & recovery', true],
   ['transactions', 'Vouchers & receivings', 'Installment receipts, payments, salary, JV, multiple receipts, adjustments and reversals', true],
+  ['biometric-dashboard', 'CG Biometric — workstation', 'Server, scanner and session status, with member registration, allotment and transfer verification'],
+  ['biometric-verification', 'CG Biometric — allotment check', 'File + CNIC lookup, live fingerprint scan and 1:N match against the saved print'],
 ]
+
+export const biometric = {
+  title: 'CG Biometric — fingerprint verification for the ERP',
+  intro: 'A Windows desktop app I built in Flutter that plugs DigitalPersona U.are.U fingerprint readers into Super System, so no file can be allotted or transferred without the real owner present.',
+  steps: [
+    ['Register once', "The member's fingerprint is captured and saved against their CNIC, with image-quality checks before it is accepted."],
+    ['Verify by file or transfer', 'Staff enter the file number and CNIC; the app pulls the member, plot and approval status from the ERP.'],
+    ['Scan to match', 'A live scan is matched 1:N against the saved template through Windows Biometric Framework (Dart FFI); the result is logged back to the ERP.'],
+  ],
+  points: [
+    'Templates stay on the secure server; the desktop app only holds a 5-hour session token.',
+    'Server and scanner heartbeat every 30 s, with clear "plug in the reader" and offline states.',
+    'Shipped as a branded installer per housing society (Anchorage, Faisal Town and others).',
+    'Stops impersonation and proxy transfers, and removed manual attendance and identity checks.',
+  ],
+}
 
 export const finance = {
   intro: <>I designed and built the accounting engine behind the ERP. Every receipt, payment, salary, commission, charge and adjustment posts a <b>balanced double-entry voucher</b> into a multi-level <b>Chart of Accounts</b>. Each voucher passes through staged approvals and feeds a full set of financial statements, by project or consolidated.</>,
