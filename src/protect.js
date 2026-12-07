@@ -27,6 +27,15 @@ function blockedKey(e) {
 export function enableProtection() {
   if (import.meta.env.DEV) return // keep the dev server usable
 
+  // no text selection, copying or cutting (form fields excepted)
+  document.documentElement.classList.add('noselect')
+  const editable = (t) => t && (t.closest && t.closest('input, textarea, [contenteditable="true"]'))
+  ;['selectstart', 'copy', 'cut'].forEach((ev) =>
+    document.addEventListener(ev, (e) => { if (!editable(e.target)) e.preventDefault() }, true))
+  document.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && ['a', 'c', 'x'].includes((e.key || '').toLowerCase()) && !editable(e.target)) e.preventDefault()
+  }, true)
+
   // right-click, image drag and long-press menus
   document.addEventListener('contextmenu', (e) => e.preventDefault())
   document.addEventListener('dragstart', (e) => { if (e.target.tagName === 'IMG') e.preventDefault() })

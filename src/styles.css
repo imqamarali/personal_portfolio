@@ -281,3 +281,8 @@ html.shield .shield-msg{display:grid;position:fixed;inset:0;z-index:200;place-it
 .xp-chips{display:flex;flex-wrap:wrap;gap:5px}
 .xp-chip{font-size:12px;font-weight:600;border-radius:999px;padding:2px 11px;border:1px solid var(--line);background:#fff;color:var(--ink2)}
 .xp-chip.total{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* no text selection (inputs stay usable) */
+html.noselect body{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}
+html.noselect input,html.noselect textarea{-webkit-user-select:text;user-select:text}
+html.noselect ::selection{background:transparent}
