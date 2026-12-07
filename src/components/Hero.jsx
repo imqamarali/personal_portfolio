@@ -1,3 +1,4 @@
+import { experienceShort } from '../experience.js'
 import { SecureImg } from './SecureImg.jsx'
 import { profile, pills, stats, nav } from '../data.jsx'
 
@@ -16,7 +17,7 @@ export function Hero() {
         </div>
       </div>
       <div className="stats">
-        {stats.map(([n, l]) => <div className="stat" key={l}><b>{n}</b><span>{l}</span></div>)}
+        {stats.map(([n, l]) => <div className="stat" key={l}><b>{n === 'auto:experience' ? experienceShort() : n}</b><span>{l}</span></div>)}
       </div>
     </header>
   )

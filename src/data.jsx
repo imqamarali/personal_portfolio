@@ -21,7 +21,7 @@ export const pills = [
 ]
 
 export const stats = [
-  ['3+ yrs', 'Building production business software'],
+  ['auto:experience', 'Building production business software'], // filled in live, see src/experience.js
   ['12+', 'Production systems & apps shipped'],
   ['11+', 'Client organisations served'],
   ['238', 'Controllers in the flagship ERP'],
