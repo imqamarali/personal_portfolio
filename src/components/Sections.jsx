@@ -3,6 +3,16 @@ import { useState } from 'react'
 import { profile, about, industries, achievements, currentJob, jobs, clients, erp, finance, projectFilters, projects, practices } from '../data.jsx'
 import { Chips } from './Sidebar.jsx'
 
+// Career start: 1 April 2023. Years and months are counted live from today's date.
+const CAREER_START = new Date(2023, 3, 1)
+function experienceSince(start, now = new Date()) {
+  let months = (now.getFullYear() - start.getFullYear()) * 12 + (now.getMonth() - start.getMonth())
+  if (now.getDate() < start.getDate()) months -= 1
+  const y = Math.floor(months / 12), m = months % 12
+  const part = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`
+  return [y && part(y, 'year'), m && part(m, 'month')].filter(Boolean).join(' ') || 'Less than a month'
+}
+
 const Head = ({ icon, title, children }) => (
   <div className="h"><h2><i>{icon}</i>{title}</h2>{children}</div>
 )
@@ -28,7 +38,12 @@ export function About() {
 export function Experience() {
   return (
     <section className="card" id="experience">
-      <Head icon="⌂" title="Work experience"><small>April 2023 – Present</small></Head>
+      <Head icon="⌂" title="Work experience">
+        <div className="xp-chips">
+          <span className="xp-chip total">{experienceSince(CAREER_START)} experience</span>
+          <span className="xp-chip">Apr 2023 – Present</span>
+        </div>
+      </Head>
       <div className="job now">
         <a className="job-logo" href={currentJob.url} target="_blank" rel="noopener" aria-label="HBCS website">
           <SecureImg src={`/logos/${currentJob.logo}.webp`} alt="HBCS logo" />
