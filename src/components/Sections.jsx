@@ -51,8 +51,15 @@ export function Experience() {
       <div className="xp">
         {jobs.map((j) => (
           <div className="job" key={j.title}>
-            <div className="top"><h3>{j.title}</h3><span className="when">{j.when}</span></div>
-            <div className="co">{j.company}</div>
+            <div className="job-head">
+              <a className={`job-mark${j.logoWide ? ' wide' : ''}`} href={j.url} target="_blank" rel="noopener" aria-label={`${j.company} website`}>
+                <SecureImg src={`/logos/${j.logo}.webp`} alt={`${j.company} logo`} />
+              </a>
+              <div className="job-id">
+                <div className="top"><h3>{j.title}</h3><span className="when">{j.when}</span></div>
+                <div className="co"><a href={j.url} target="_blank" rel="noopener">{j.company}</a></div>
+              </div>
+            </div>
             <ul>{j.points.map((p) => <li key={p}>{p}</li>)}</ul>
           </div>
         ))}

@@ -96,6 +96,7 @@ export const currentJob = {
 export const jobs = [
   {
     title: 'Senior Software Developer', when: 'Apr 2024 – Dec 2026', company: 'Creative Garage Pvt Ltd · Islamabad',
+    url: 'http://creativegarage.org/', logo: 'creative-garage', logoWide: true,
     points: [
       "Architect and maintain the company's real-estate ERP and CRM covering property, sales, finance, HR, payroll, attendance and reporting.",
       'Built the finance and accounting module: chart of accounts, double-entry vouchers, ledgers, financial statements and bank reconciliation.',
@@ -107,6 +108,7 @@ export const jobs = [
   },
   {
     title: 'Full Stack Developer', when: 'Apr 2023 – Mar 2024', company: 'Dione Software',
+    url: 'https://dione.software/', logo: 'dione',
     points: [
       'Built and shipped full-stack features across 3+ client projects, owning React.js frontends and PHP/REST backends from spec to deployment.',
       'Developed cross-platform mobile and web apps with Flutter and React, improving load times and API response handling.',
