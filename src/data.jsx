@@ -13,6 +13,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/imqamarali/',
   github: 'https://github.com/imqamarali',
   location: 'Islamabad, Pakistan',
+  cv: '/Qamar-Ali-CV.pdf', // one-page CV (copy of D:\docs\CV\Qamar Ali.pdf)
 }
 
 export const pills = [

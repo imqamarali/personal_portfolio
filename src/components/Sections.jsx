@@ -193,7 +193,8 @@ export function Cta() {
         <p>Open to full-time roles, remote positions and project work: ERP/CRM, finance systems, integrations, automation and mobile apps.</p>
       </div>
       <div className="btns">
-        <a className="btn" href={`mailto:${profile.email}`}>Email me</a>
+        <a className="btn" href={profile.cv} download="Qamar-Ali-CV.pdf">⤓ Download CV</a>
+        <a className="btn o" href={`mailto:${profile.email}`}>Email me</a>
         <a className="btn o" href={profile.linkedin} target="_blank" rel="noopener">LinkedIn</a>
         <a className="btn o" href={profile.github} target="_blank" rel="noopener">GitHub</a>
       </div>

@@ -18,6 +18,7 @@ export const Sidebar = forwardRef(function Sidebar(_, ref) {
           <li><b>in</b><a href={profile.linkedin} target="_blank" rel="noopener">linkedin.com/in/imqamarali</a></li>
           <li><b>⌘</b><a href={profile.github} target="_blank" rel="noopener">github.com/imqamarali</a></li>
           <li><b>⌖</b>{profile.location}</li>
+          <li><b>⤓</b><a href={profile.cv} download="Qamar-Ali-CV.pdf">Download CV (PDF)</a></li>
         </ul>
       </div>
 

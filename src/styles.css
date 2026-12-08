@@ -295,3 +295,10 @@ html.noselect ::selection{background:transparent}
 .job-id{flex:1;min-width:0}
 .job .co a{color:var(--navy2)}
 @media(max-width:600px){.job-mark.wide{width:118px}}
+
+/* download CV buttons */
+.pill.cv{background:var(--navy);border-color:var(--navy);color:#fff}
+.pill.cv:hover{background:var(--navy2);text-decoration:none}
+.qnav a.cv{margin-left:auto;background:var(--wood);border-color:var(--wood);color:#fff}
+.qnav a.cv:hover{background:var(--wooddark);border-color:var(--wooddark)}
+@media(max-width:920px){.qnav a.cv{margin-left:0}}
