@@ -15,7 +15,6 @@ export function Hero() {
         <div className="pills">
           {pills.map((p) => <span className="pill" key={p}>{p}</span>)}
           <span className="pill ok">● Open to opportunities</span>
-          <CvButton className="pill cv" />
         </div>
       </div>
       <div className="stats">

@@ -1,5 +1,4 @@
 import { forwardRef } from 'react'
-import { CvButton } from './CvModal.jsx'
 import { profile, skills, chipGroups, education, services } from '../data.jsx'
 
 const Chips = ({ items, tone = '' }) => (
@@ -19,7 +18,6 @@ export const Sidebar = forwardRef(function Sidebar(_, ref) {
           <li><b>in</b><a href={profile.linkedin} target="_blank" rel="noopener">linkedin.com/in/imqamarali</a></li>
           <li><b>⌘</b><a href={profile.github} target="_blank" rel="noopener">github.com/imqamarali</a></li>
           <li><b>⌖</b>{profile.location}</li>
-          <li><b>◫</b><CvButton className="linkish">View CV</CvButton></li>
         </ul>
       </div>
 
