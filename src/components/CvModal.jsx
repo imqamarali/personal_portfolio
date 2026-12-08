@@ -40,7 +40,6 @@ export function CvModal() {
           <div className="cvm-title"><b>{profile.name}</b> — Curriculum Vitae <span className="cvm-tag">View only</span></div>
           <div className="cvm-actions">
             <button type="button" onClick={() => setZoom((z) => !z)}>{zoom ? '− Fit to screen' : '+ Zoom in'}</button>
-            <a href={`mailto:${profile.email}?subject=CV%20request`}>✉ Request a copy</a>
             <button type="button" className="cvm-x" aria-label="Close" onClick={() => setOpen(false)}>×</button>
           </div>
         </div>
