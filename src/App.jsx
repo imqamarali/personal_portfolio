@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { Hero, QuickNav } from './components/Hero.jsx'
 import { Sidebar } from './components/Sidebar.jsx'
 import { Screens } from './components/Screens.jsx'
+import { CvModal } from './components/CvModal.jsx'
 import { About, Experience, Clients, Erp, Finance, Projects, Practices, Cta } from './components/Sections.jsx'
 
 // Sidebar follows the page in both directions: pinned at the top when it fits, otherwise it scrolls
@@ -64,6 +65,7 @@ export default function App() {
       </div>
       <footer>© {new Date().getFullYear()} Qamar Ali · Software Engineer · Islamabad, Pakistan</footer>
     </div>
+    <CvModal />
     <div className="shield-msg" aria-hidden="true">Content is protected. Return to the page to continue viewing.</div>
     </>
   )

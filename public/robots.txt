@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /screens/
 Disallow: /logos/
+Disallow: /cv/
 
 User-agent: Googlebot-Image
 Disallow: /

@@ -5,7 +5,7 @@
   "outputDirectory": "dist",
   "redirects": [
     {
-      "source": "/(screens|logos)/:file*",
+      "source": "/(screens|logos|cv)/:file*",
       "missing": [{ "type": "header", "key": "referer" }],
       "destination": "/",
       "permanent": false
@@ -36,7 +36,7 @@
       ]
     },
     {
-      "source": "/(logos|screens)/(.*)",
+      "source": "/(logos|screens|cv)/(.*)",
       "headers": [{ "key": "Cache-Control", "value": "private, max-age=604800" }]
     },
     {

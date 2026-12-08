@@ -1,5 +1,6 @@
 import { experienceText } from '../experience.js'
 import { SecureImg } from './SecureImg.jsx'
+import { CvButton } from './CvModal.jsx'
 import { useState } from 'react'
 import { profile, about, industries, achievements, currentJob, jobs, clients, erp, finance, projectFilters, projects, practices } from '../data.jsx'
 import { Chips } from './Sidebar.jsx'
@@ -193,7 +194,7 @@ export function Cta() {
         <p>Open to full-time roles, remote positions and project work: ERP/CRM, finance systems, integrations, automation and mobile apps.</p>
       </div>
       <div className="btns">
-        <a className="btn" href={profile.cv} download="Qamar-Ali-CV.pdf">⤓ Download CV</a>
+        <CvButton className="btn" />
         <a className="btn o" href={`mailto:${profile.email}`}>Email me</a>
         <a className="btn o" href={profile.linkedin} target="_blank" rel="noopener">LinkedIn</a>
         <a className="btn o" href={profile.github} target="_blank" rel="noopener">GitHub</a>
