@@ -328,3 +328,5 @@ button.linkish:hover{text-decoration:underline}
 .cvm-page img{display:block;width:100%;height:auto;aspect-ratio:1700/2200;pointer-events:none}
 .cvm-mark{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='220'%3E%3Ctext x='50%25' y='50%25' fill='%231c3457' fill-opacity='0.045' font-family='Arial' font-size='22' font-weight='700' text-anchor='middle' transform='rotate(-28 180 110)'%3Eqamar-ali.vercel.app %C2%B7 view only%3C/text%3E%3C/svg%3E")}
 @media(max-width:600px){.cvm{padding:0}.cvm-box{height:100vh;border-radius:0}.cvm-body{padding:8px}.cvm-title{font-size:12px}}
+button.pill.cv{display:inline-flex;align-items:center;gap:5px;line-height:inherit;box-shadow:0 1px 2px rgba(28,52,87,.25);transition:background .15s,transform .15s}
+button.pill.cv:hover{transform:translateY(-1px)}

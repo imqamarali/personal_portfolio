@@ -15,6 +15,7 @@ export function Hero() {
         <div className="pills">
           {pills.map((p) => <span className="pill" key={p}>{p}</span>)}
           <span className="pill ok">● Open to opportunities</span>
+          <CvButton className="pill cv" />
         </div>
       </div>
       <div className="stats">
@@ -28,7 +29,6 @@ export function QuickNav() {
   return (
     <nav className="qnav">
       {nav.map(([id, label]) => <a href={`#${id}`} key={id}>{label}</a>)}
-      <CvButton className="cv" />
     </nav>
   )
 }
