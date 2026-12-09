@@ -10,12 +10,14 @@ export function Hero() {
       <div>
         <div className="eyebrow">{profile.eyebrow}</div>
         <h1>{profile.name}</h1>
-        <div className="role">{profile.role}&nbsp;&nbsp;|&nbsp;&nbsp;{profile.focus}</div>
+        <div className="role"><span className="role-main">{profile.role}</span><span className="role-sep">&nbsp;&nbsp;|&nbsp;&nbsp;</span><span className="role-focus">{profile.focus}</span></div>
         <div className="tag">{profile.tagline}</div>
         <div className="pills">
           {pills.map((p) => <span className="pill" key={p}>{p}</span>)}
-          <span className="pill ok">● Open to opportunities</span>
-          <CvButton className="pill cv" />
+          <span className="hero-actions">
+            <span className="pill ok">● Open to opportunities</span>
+            <CvButton className="pill cv" />
+          </span>
         </div>
       </div>
       <div className="stats">

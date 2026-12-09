@@ -330,3 +330,35 @@ button.linkish:hover{text-decoration:underline}
 @media(max-width:600px){.cvm{padding:0}.cvm-box{height:100vh;border-radius:0}.cvm-body{padding:8px}.cvm-title{font-size:12px}}
 button.pill.cv{display:inline-flex;align-items:center;gap:5px;line-height:inherit;box-shadow:0 1px 2px rgba(28,52,87,.25);transition:background .15s,transform .15s}
 button.pill.cv:hover{transform:translateY(-1px)}
+
+/* ---------- header: compact phone layout ---------- */
+.hero-actions{display:contents}
+@media(max-width:600px){
+  .hero{padding:46px 12px 12px;gap:8px;background-size:auto 92px}
+  .hero:before{height:92px}
+  .avatar{width:84px;height:84px;border-width:3px}
+  .hero .eyebrow{font-size:9.5px;letter-spacing:1.6px}
+  .hero .eyebrow:before{width:14px}
+  .hero h1{font-size:28px;margin:2px 0 3px}
+  .hero .role{font-size:13px;line-height:1.35}
+  .hero .role-main{display:block;font-weight:700;color:var(--ink)}
+  .hero .role-sep{display:none}
+  .hero .role-focus{display:block;font-size:12px;font-weight:500;color:var(--muted)}
+  .hero .tag{font-size:13px;margin:5px 0 8px;line-height:1.35}
+  .pills{gap:4px;justify-content:center}
+  .pill{font-size:10.5px;padding:2px 8px}
+  .hero-actions{display:flex;width:100%;justify-content:center;gap:6px;margin-top:4px}
+  .hero-actions .pill{font-size:12px;padding:5px 12px}
+  .stats{grid-template-columns:repeat(3,1fr);gap:5px;margin-top:2px}
+  .stat{padding:6px 7px;border-radius:9px}
+  .stat b{font-size:15px}
+  .stat span{font-size:9.5px;line-height:1.2}
+}
+@media(max-width:360px){
+  .hero h1{font-size:25px}
+  .stat span{font-size:9px}
+}
+/* tablet / small laptop: keep the text side cream so it stays readable over the slats */
+@media(min-width:601px) and (max-width:1240px){
+  .hero{background-image:linear-gradient(90deg,#f6f0e7 0%,#f6f0e7 50%,rgba(246,240,231,.82) 66%,rgba(246,240,231,0) 88%),url("/hero-bg.webp"),linear-gradient(180deg,#f4ede3,#ebe3d8);background-position:0 0,right top,0 0;background-size:100% 100%,auto 100%,100% 100%;background-repeat:no-repeat}
+}
